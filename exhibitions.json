@@ -20,16 +20,6 @@
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
-    "title": "공룡AR트릭아트전",
-    "venue": "화성어린이복합문화센터 아이누리극장",
-    "desc": "",
-    "start": "2024-01-01",
-    "end": "2026-12-31",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=295982",
-    "img": "http://www.culture.go.kr/upload/rdf/24/11/rdf_2024110121225855972.jpg",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
     "title": "국립중앙박물관 기증관 재개관",
     "venue": "국립중앙박물관",
     "desc": "",
@@ -230,26 +220,6 @@
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
-    "title": "가나아트컬렉션 《기술의 저변: 경계에 선 장면들》",
-    "venue": "서울시립미술관",
-    "desc": "",
-    "start": "2026-04-16",
-    "end": "2026-11-22",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=376586",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202604/d75df319f1e94752b8e37e952da7a051.jpg",
-    "grad": "linear-gradient(135deg,#1a3050,#2a5070)"
-  },
-  {
-    "title": "2026 성북구립미술관 기획전시 《이정윤: 노래하는 집》",
-    "venue": "김중업 건축문화의 집",
-    "desc": "",
-    "start": "2026-04-17",
-    "end": "2026-11-21",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=377100",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202604/37944814e31142388e4f1a8df9b8f5c2.jpg",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
     "title": "클레이아크김해미술관 개관 20주년 특별기획전 &lt;주름과 덧댐&gt;",
     "venue": "클레이아크 김해미술관",
     "desc": "",
@@ -280,6 +250,26 @@
     "grad": "linear-gradient(135deg,#0a1228,#1a2a50)"
   },
   {
+    "title": "2026년 홍티아트센터 입주작가 &sum;Mmm(이음)전 - Serendipity: 우연이 의미가 되는 순간",
+    "venue": "홍티아트센터",
+    "desc": "",
+    "start": "2026-04-29",
+    "end": "2026-11-25",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=408697",
+    "img": "http://www.culture.go.kr/upload/rdf/26/11/rdf_2026111721171890804.jpg",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
+    "title": "오~감각미술관",
+    "venue": "국립현대미술관 과천관",
+    "desc": "",
+    "start": "2026-04-30",
+    "end": "2027-02-21",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=378432",
+    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202605/f129d2bc798a4edd8e2e8a93c58476c9.JPG",
+    "grad": "linear-gradient(135deg,#0a1228,#1a2a50)"
+  },
+  {
     "title": "대구미술관 교육형 전시 《고양이도 임금을 볼 수 있다》",
     "venue": "대구미술관",
     "desc": "",
@@ -307,16 +297,6 @@
     "end": "2026-11-29",
     "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=385021",
     "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202606/2d142f5b47b9406abf5e6a25695210f1.png",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
-    "title": "2026년 방짜유기박물관 &lsquo;팔공산 선비의 멋, 공산의 구곡&rsquo;",
-    "venue": "대구방짜유기박물관",
-    "desc": "",
-    "start": "2026-05-27",
-    "end": "2026-11-22",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=399970",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/b950fe6d39b9477e97fb0215cb96f010.jpg",
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
@@ -420,16 +400,6 @@
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
-    "title": "[화성시어린이문화센터] 다정하게 이름을 부르면,",
-    "venue": "화성시생활문화센터",
-    "desc": "",
-    "start": "2026-07-21",
-    "end": "2026-12-20",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=394109",
-    "img": "http://www.culture.go.kr/upload/rdf/26/08/rdf_2026081921242845315.jpg",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
     "title": "[기억프로젝트Ⅹ] 기억의 창고",
     "venue": "안산어촌민속박물관",
     "desc": "",
@@ -497,6 +467,36 @@
     "end": "2027-02-14",
     "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=394528",
     "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/8966fe9faefa42739d6822d7d77f0b6b.jpg",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
+    "title": "해피 오남: 모두의 축제, 함께 즐기는 춤",
+    "venue": "국립민속박물관 파주",
+    "desc": "",
+    "start": "2026-08-14",
+    "end": "2026-12-06",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=394513",
+    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/82f7225dd4ca4833a747725715aea586.jpg",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
+    "title": "2026년 수토역사전시관 공동기획전 &quot;울릉도, 1919&quot;",
+    "venue": "독도박물관",
+    "desc": "",
+    "start": "2026-08-14",
+    "end": "2027-02-12",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=395920",
+    "img": "http://www.culture.go.kr/upload/rdf/26/08/rdf_2026082821201160943.jpg",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
+    "title": "2026년 양구근현대사박물관 기획전 &#39;열여덟 살의 한수자, 다시 만세를 부르다&#39;",
+    "venue": "양구근현대사박물관",
+    "desc": "",
+    "start": "2026-08-25",
+    "end": "2026-11-29",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=405907",
+    "img": "http://www.culture.go.kr/upload/rdf/26/11/rdf_2026110221174834868.jpg",
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   }
 ]
