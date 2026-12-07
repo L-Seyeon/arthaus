@@ -80,16 +80,6 @@
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
-    "title": "종로구립 박노수미술관 개관12주년 기념전시 「산수&middot;격물」",
-    "venue": "종로구립 박노수미술관",
-    "desc": "",
-    "start": "2025-09-19",
-    "end": "2026-12-06",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=366683",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202601/e0a7e01144474b71b7e691bada7de617.jpg",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
     "title": "미디어&middot;아트 융합 전시 DREAM LIGHT",
     "venue": "수원시미디어센터",
     "desc": "",
@@ -170,6 +160,16 @@
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
+    "title": "2026 소장품전 《블랑 블랙 파노라마》",
+    "venue": "수원시립미술관",
+    "desc": "",
+    "start": "2026-02-12",
+    "end": "2027-03-01",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=368076",
+    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202602/981ce89af1044208a2bb62613d642ef8.jpg",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
     "title": "열린수장고 상설전 《DMA 소장품 하이라이트 2026》",
     "venue": "대전시립미술관",
     "desc": "",
@@ -188,16 +188,6 @@
     "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=371541",
     "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202603/70412e6a6ffc4e88bb9b27b83650f671.png",
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
-    "title": "MMCA 다원예술 2026: 탐정의 시간",
-    "venue": "국립현대미술관 서울관",
-    "desc": "",
-    "start": "2026-04-01",
-    "end": "2026-12-06",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=364986",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202602/2e5dd05740144ea68d2405a9776549f4.jpg",
-    "grad": "linear-gradient(135deg,#0a1228,#1a2a50)"
   },
   {
     "title": "청주 갤러리 원 정기 대관 모집",
@@ -280,6 +270,16 @@
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
+    "title": "찰나의 영원, 제주를 담다 - 고 김영갑 작가 기증 사진전",
+    "venue": "국립제주박물관",
+    "desc": "",
+    "start": "2026-06-16",
+    "end": "2027-03-01",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=384573",
+    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202606/e5fe7793e83944b09e5f93523e88b720.jpg",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
     "title": "모던시대 선비의 안목이 머문 자리 - 일상과 예술의 균형",
     "venue": "국립나주박물관",
     "desc": "",
@@ -310,16 +310,6 @@
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
-    "title": "개관 20주년 기념 「북적북적(BOOK的BOOK積) 20년: 우리가 자란 시간, 우리가 그릴 미래」",
-    "venue": "국립어린이청소년도서관",
-    "desc": "",
-    "start": "2026-06-26",
-    "end": "2026-11-30",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=387427",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202607/33cab048514b4a4db225ed92a3b294c2.png",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
     "title": "왕영미 개인전 《Sunflower Codes》",
     "venue": "루나아틀리에",
     "desc": "",
@@ -340,16 +330,6 @@
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
-    "title": "신평의 나이테",
-    "venue": "고양시예술창작공간 새들",
-    "desc": "",
-    "start": "2026-07-10",
-    "end": "2026-11-30",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=392728",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/589f1a00d0094da6b0c16dd2efa7ad17.jpg",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
     "title": "단종 한국 게임, 다시 켜다",
     "venue": "국립중앙도서관",
     "desc": "",
@@ -357,6 +337,16 @@
     "end": "2026-12-31",
     "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=395494",
     "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/9f105143b3924aa98a279aa1ae521b06.png",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
+    "title": "특별기획전시 &lt;마티에르! 박수근과 함께한 동시대작가展&gt;",
+    "venue": "양구군립 박수근미술관",
+    "desc": "",
+    "start": "2026-07-17",
+    "end": "2027-03-07",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=394077",
+    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/7ed2b9eae8be4313a2f7544df45c4b5c.png",
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
@@ -380,16 +370,6 @@
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
-    "title": "올해의 작가상 2026",
-    "venue": "국립현대미술관 서울관",
-    "desc": "",
-    "start": "2026-07-24",
-    "end": "2026-12-06",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=364451",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202607/c3ad9d7727864bab98c12659bad530b6.png",
-    "grad": "linear-gradient(135deg,#0a1228,#1a2a50)"
-  },
-  {
     "title": "태릉선수촌 개촌 60주년 특별전시 &#39;미션 1966, 태릉선수촌 아시아를 겨냥하다&#39;",
     "venue": "태릉선수촌",
     "desc": "",
@@ -397,16 +377,6 @@
     "end": "2027-02-28",
     "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=387694",
     "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202607/f5c16e47c3f549cfaf53a074b0a08e60.jpg",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
-    "title": "그린그린 뮤지엄 : 감각 노트",
-    "venue": "수원시립만석전시관",
-    "desc": "",
-    "start": "2026-08-11",
-    "end": "2026-12-04",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=394057",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/d27f66ecbd474eaaa87f50af653bff05.jpg",
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
@@ -427,16 +397,6 @@
     "end": "2027-02-14",
     "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=394528",
     "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/8966fe9faefa42739d6822d7d77f0b6b.jpg",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
-    "title": "해피 오남: 모두의 축제, 함께 즐기는 춤",
-    "venue": "국립민속박물관 파주",
-    "desc": "",
-    "start": "2026-08-14",
-    "end": "2026-12-06",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=394513",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/82f7225dd4ca4833a747725715aea586.jpg",
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
@@ -490,13 +450,53 @@
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
-    "title": "2026 아뜰리에 광화 세 번째 전시 〈물드는 빛〉",
-    "venue": "세종문화회관",
+    "title": "ACC 미래상 2026: 김영은《미래의 청취자들에게: 이동하는 소리》",
+    "venue": "국립아시아문화전당 문화창조원 복합 1관",
     "desc": "",
-    "start": "2026-09-01",
-    "end": "2026-11-30",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=397108",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/ca722e3b58794ccfb33d8f04aed8bfc4.jpg",
+    "start": "2026-09-03",
+    "end": "2027-02-14",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=394036",
+    "img": "http://www.culture.go.kr/upload/rdf/26/08/rdf_2026081921234352262.jpg",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
+    "title": "짓고 쓰다 - 건축과 기록",
+    "venue": "국립전주박물관",
+    "desc": "",
+    "start": "2026-09-08",
+    "end": "2026-12-07",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=398428",
+    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/8c278db2c0be452bb2684c9ba202e17f.png",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
+    "title": "하반기 열린수장고 소장품 기획전 《풀의 시간》",
+    "venue": "대전시립미술관",
+    "desc": "",
+    "start": "2026-09-08",
+    "end": "2026-12-20",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=397501",
+    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/11c45a3125344ac6bfbfadd9c632b6c6.jpg",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
+    "title": "[코리아나화장박물관] 三國三美: 한중일 화장문화",
+    "venue": "코리아나화장박물관",
+    "desc": "",
+    "start": "2026-09-10",
+    "end": "2027-01-29",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=400440",
+    "img": "http://www.culture.go.kr/upload/rdf/26/09/rdf_2026093021172722843.jpg",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
+    "title": "2026년 한국수중발굴 50년 기념 특별전 &lt;바다를 건넌 나무, 자단&gt;",
+    "venue": "국립해양문화재연구소 목포해양유물전시관",
+    "desc": "",
+    "start": "2026-09-14",
+    "end": "2027-02-14",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=399972",
+    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/ac932713079e40bebe5810b4cfc62bbb.png",
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   }
 ]
