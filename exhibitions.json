@@ -120,16 +120,6 @@
     "grad": "linear-gradient(135deg,#3a2800,#5a4000)"
   },
   {
-    "title": "'Invisible Actors'",
-    "venue": "갤러리 팔조",
-    "desc": "",
-    "start": "2025-12-09",
-    "end": "2026-12-10",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=362073",
-    "img": "http://www.culture.go.kr/upload/rdf/25/12/show_2025121121334580549.jpg",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
     "title": "[갤러리 원] 2026년 정기 대관모집",
     "venue": "갤러리 원",
     "desc": "",
@@ -167,16 +157,6 @@
     "end": "2027-03-01",
     "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=368076",
     "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202602/981ce89af1044208a2bb62613d642ef8.jpg",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
-    "title": "열린수장고 상설전 《DMA 소장품 하이라이트 2026》",
-    "venue": "대전시립미술관",
-    "desc": "",
-    "start": "2026-03-03",
-    "end": "2026-12-13",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=369846",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202602/ad18cf0a637e4b059ec687208c53b8a9.jpg",
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
@@ -257,16 +237,6 @@
     "end": "2026-12-20",
     "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=394839",
     "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/f673240ab58f486bb52d470357c90d3b.jpg",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
-    "title": "2026 기형도문학관 기획전시 &lt;다시, 그 길 위의 우리: 길 위에서 중얼거리다&gt;",
-    "venue": "기형도문학관",
-    "desc": "",
-    "start": "2026-06-02",
-    "end": "2026-12-13",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=384083",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202606/7eb1fa55aba44f849880d79043fffbcd.jpg",
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
@@ -460,16 +430,6 @@
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   },
   {
-    "title": "짓고 쓰다 - 건축과 기록",
-    "venue": "국립전주박물관",
-    "desc": "",
-    "start": "2026-09-08",
-    "end": "2026-12-07",
-    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=398428",
-    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/8c278db2c0be452bb2684c9ba202e17f.png",
-    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
-  },
-  {
     "title": "하반기 열린수장고 소장품 기획전 《풀의 시간》",
     "venue": "대전시립미술관",
     "desc": "",
@@ -497,6 +457,46 @@
     "end": "2027-02-14",
     "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=399972",
     "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/ac932713079e40bebe5810b4cfc62bbb.png",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
+    "title": "2026 천안제로프로젝트 《눈금 없는 자(尺): 분류 이전의 것들》",
+    "venue": "천안시립미술관",
+    "desc": "",
+    "start": "2026-09-15",
+    "end": "2026-12-20",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=401647",
+    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/26506dd148ea474e8342397de387c0e7.jpg",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
+    "title": "개관 15주년 기념 소장품 특별전 《고야의 판화: 나는 그것을 보았다》",
+    "venue": "대구미술관",
+    "desc": "",
+    "start": "2026-09-15",
+    "end": "2027-02-14",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=408510",
+    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/ad0b4789cfd84c328d40894150a8ede0.png",
+    "grad": "linear-gradient(135deg,#2a1a08,#3a2810)"
+  },
+  {
+    "title": "2026년 상주박물관 기증유물전 &#39;당신이 건넨 시간, 상주의 역사가 되다&#39;",
+    "venue": "상주박물관",
+    "desc": "",
+    "start": "2026-09-15",
+    "end": "2027-03-01",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=402794",
+    "img": "http://www.culture.go.kr/upload/rdf/26/10/rdf_2026101921172119386.jpg",
+    "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
+  },
+  {
+    "title": "이 모든 어제의 미술관에게 Dear All The Yesterdays",
+    "venue": "부산시립미술관",
+    "desc": "",
+    "start": "2026-09-16",
+    "end": "2027-03-14",
+    "url": "https://www.culture.go.kr/culture/cultureEvent/cultureEventView.do?seq=398836",
+    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/fd5a5ef0f9e04e899e0ea927ff5f787f.png",
     "grad": "linear-gradient(135deg,#1a2040,#2a3060)"
   }
 ]
